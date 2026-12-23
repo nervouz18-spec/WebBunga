@@ -309,9 +309,9 @@ export const copy: Record<
     },
     simulator: {
       kicker: 'Pre-Inquiry Floral Estimator',
-      heading: 'Wedding Floral Estimator & Custom Stem Builder',
+      heading: 'Wedding Floral Estimator',
       subheading:
-        'Plan the full floral story—corsages, bridesmaid bouquets, table centrepieces, altar arrangements and more—with honest ranges before your quotation. Prefer a single arrangement? Build your own stem estimate below.',
+        'Plan the full floral story—corsages, bridesmaid bouquets, table centrepieces, altar arrangements and more—with honest ranges before your quotation, so there are no surprises later.',
       weddingModeLabel: 'Wedding Floral Estimator',
       stemModeLabel: 'Custom Stem Builder',
       weddingHint:
@@ -582,9 +582,9 @@ export const copy: Record<
     },
     simulator: {
       kicker: 'Kalkulator Estimasi Pra-Order',
-      heading: 'Simulator Bunga Wedding & Rangkai Tangkai',
+      heading: 'Simulator Bunga Wedding',
       subheading:
-        'Rencanakan seluruh kebutuhan bunga wedding—korsase, buket bridesmaid, bunga meja, dekorasi altar, dan lainnya—dengan kisaran harga transparan sebelum quotation. Ingin rangkaian satuan? Susun estimasi tangkai di bawah.',
+        'Rencanakan seluruh kebutuhan bunga wedding—korsase, buket bridesmaid, bunga meja, dekorasi altar, dan lainnya—dengan kisaran harga transparan sebelum quotation, jadi tidak ada kejutan biaya.',
       weddingModeLabel: 'Estimasi Bunga Wedding',
       stemModeLabel: 'Rangkai Per Tangkai',
       weddingHint:

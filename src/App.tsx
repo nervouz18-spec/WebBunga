@@ -807,7 +807,6 @@ export default function App() {
           language={language}
           currency={currency}
           publishedCalculator={activePublishedCalculator}
-          onAddToCart={handleAddToCart}
           onSendEstimateToCrm={handleCreateCrmLead}
           onOpenCrm={() => setAppMode('crm')}
         />
